@@ -42,7 +42,7 @@ describe('NotebooksController (e2e)', () => {
   it('/notebooks (POST) debe fallar si falta la descripcion de la falla', async () => {
     const res = await request(app.getHttpServer())
       .post('/notebooks')
-      .send({ descripcion: 'Sin descripcion' });
+      .send({ descripcion: 'Sin descripcion de falla' });
     expect(res.status).toBe(400);
   });
 });
